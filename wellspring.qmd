@@ -428,7 +428,7 @@ Conclusion: Based on the test statistics, there is no statistically significant 
 
 Re-summary
 
--   RQ1: Members who are younger, have more program interests, and have been registered longer tend to attend more services overall.
+-   RQ1: Members who are older, have more program interests, and have been registered longer tend to attend more services overall.
 
 -   RQ2: Members with children under 18 attended fewer services on average than members without children, suggesting family responsibilities may limit participation.
 
